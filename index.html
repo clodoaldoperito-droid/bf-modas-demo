@@ -1,38 +1,133 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BF MODAS — Mogi Mirim/SP</title>
-<meta name="description" content="BF Modas: confiança, ousadia e autenticidade em cada peça. Rua Sete de Setembro, Mogi Mirim/SP. Envio para todo o Brasil.">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BF Modas — Mogi Mirim/SP</title>
+<meta name="description" content="BF Modas: confiança, ousadia e autenticidade em cada peça. Rua Sete de Setembro, 366, Aterrado, Mogi Mirim/SP. Envio para todo o Brasil.">
+<link rel="icon" href="assets/logo-bf.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,800;1,900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}body{font-family:Arial,Helvetica,sans-serif;background:#0d0d0f;color:#f5f2ea}
-header{position:sticky;top:0;background:rgba(13,13,15,.92);padding:16px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #2a2a2e}
-.logo{font-size:28px;font-weight:900;letter-spacing:2px}.logo span{color:#e8b33c}
-.btn{display:inline-block;background:#e8b33c;color:#111;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none}
-.btn.alt{background:transparent;color:#f5f2ea;border:2px solid #e8b33c}
-.hero{padding:90px 5% 70px;text-align:center;background:radial-gradient(ellipse at top,#2b2110,#0d0d0f 65%)}
-.hero h1{font-size:clamp(38px,7vw,76px);line-height:1.05;text-transform:uppercase}
-.hero h1 em{color:#e8b33c;font-style:normal}
-.hero p{margin:22px auto;max-width:620px;font-size:19px;color:#cfc9ba}
-section{padding:60px 5%;max-width:1100px;margin:auto}
-h2{font-size:32px;margin-bottom:24px;text-transform:uppercase}h2 span{color:#e8b33c}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.card{background:#17171b;border:1px solid #2a2a2e;border-radius:18px;padding:28px}
-.card h3{color:#e8b33c;margin-bottom:10px;font-size:21px}.card p{color:#cfc9ba;line-height:1.55}
-.cta{text-align:center;background:#17171b;border-radius:24px;padding:50px 24px}
-footer{padding:28px 5%;text-align:center;color:#8f8a7d;border-top:1px solid #2a2a2e;font-size:14px}
-</style></head><body>
-<header><div class="logo">BF <span>MODAS</span></div><a class="btn" href="https://www.instagram.com/_bfmodas">Instagram</a></header>
-<div class="hero"><h1>Confiança, ousadia e <em>autenticidade</em> em cada peça</h1>
-<p>Moda masculina em Mogi Mirim/SP, com envio para todo o Brasil. Novidades toda semana no Instagram da loja.</p>
-<a class="btn" href="https://www.instagram.com/_bfmodas">Ver novidades no Instagram</a>
-<a class="btn alt" href="https://linktr.ee/_bfmodas">Falar com a loja</a></div>
-<section><h2>O que você <span>encontra</span></h2><div class="grid">
-<div class="card"><h3>Camisetas oversize</h3><p>Os modelos que a BF mostra nas lives e nos vídeos da loja, para você escolher sem sair de casa.</p></div>
-<div class="card"><h3>Bermudas</h3><p>Variedade de modelos para o dia a dia, apresentados peça por peça no perfil da loja.</p></div>
-<div class="card"><h3>Looks da estação</h3><p>Opções para datas especiais e para renovar o guarda-roupa, direto da vitrine da BF Modas.</p></div>
-<div class="card"><h3>Envio para todo o Brasil</h3><p>Comprou pelo WhatsApp, a loja envia. Atendimento pelo link oficial do perfil.</p></div>
-</div></section>
-<section><div class="cta"><h2>Passe na <span>loja</span></h2>
-<p style="margin-bottom:24px;color:#cfc9ba">Rua Sete de Setembro — Mogi Mirim/SP</p>
-<a class="btn" href="https://linktr.ee/_bfmodas">Chamar no WhatsApp</a></div></section>
-<footer>Demonstração Jet Marketing — conceito não oficial</footer>
-</body></html>
+:root{--preto:#0b0b0c;--vermelho:#e30613;--dourado:#c9a227;--branco:#f5f2ec;--cinza:#9a958c}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--preto);color:var(--branco);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,.gigante{font-family:Archivo,sans-serif}
+a{color:inherit}
+.topo{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;gap:14px;padding:14px 20px;background:linear-gradient(#0b0b0ce6,#0b0b0c00)}
+.topo img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--dourado)}
+.topo .nome{font-family:Archivo;font-weight:900;font-style:italic;font-size:22px;letter-spacing:.5px}
+.topo .nome b{color:var(--vermelho)}
+.topo nav{margin-left:auto;display:flex;gap:18px;font-size:14px;font-weight:600}
+.topo nav a{text-decoration:none;opacity:.85}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:110px 20px 96px;overflow:hidden}
+.gigante{position:absolute;top:6%;left:-2%;font-size:clamp(150px,38vw,520px);font-weight:900;font-style:italic;line-height:.8;color:transparent;-webkit-text-stroke:2px #ffffff2e;white-space:nowrap;z-index:0}
+.gigante span{color:var(--vermelho);-webkit-text-stroke:0}
+.hero-foto{position:absolute;right:-6%;bottom:0;height:min(82svh,880px);width:auto;max-width:88vw;object-fit:cover;object-position:top;z-index:1;mask-image:linear-gradient(to top,transparent 0,#000 12%)}
+.hero-texto{position:relative;z-index:2;max-width:560px}
+.hero h1{font-size:clamp(42px,9vw,84px);font-weight:900;font-style:italic;line-height:.95;text-transform:uppercase}
+.hero h1 em{color:var(--vermelho);font-style:italic}
+.hero p{text-shadow:0 1px 12px #000; margin:18px 0 26px;font-size:17px;line-height:1.55;color:#e8e2d6;max-width:44ch}
+.botao{display:inline-block;background:var(--vermelho);color:#fff;font-weight:600;font-size:16px;padding:16px 28px;border-radius:999px;text-decoration:none;transition:transform .18s ease,background .18s ease}
+.botao:hover{background:#b90510;transform:translateY(-2px)}
+.botao.claro{background:transparent;border:2px solid var(--branco);margin-left:10px}
+.faixa{background:var(--vermelho);color:#fff;font-family:Archivo;font-weight:800;font-style:italic;text-transform:uppercase;font-size:clamp(16px,3.4vw,26px);padding:14px 0;white-space:nowrap;overflow:hidden}
+.faixa div{display:inline-block;animation:corre 22s linear infinite}
+@keyframes corre{to{transform:translateX(-50%)}}
+.secao{padding:90px 20px;max-width:1240px;margin:0 auto}
+.secao h2{font-size:clamp(34px,7vw,64px);font-weight:900;font-style:italic;text-transform:uppercase;line-height:.95;margin-bottom:14px}
+.secao h2 em{color:var(--dourado);font-style:italic}
+.secao .apoio{color:var(--cinza);font-size:16px;line-height:1.6;max-width:52ch;margin-bottom:40px}
+.pecas{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.peca{position:relative;overflow:hidden;border-radius:18px}
+.peca img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.peca:hover img{transform:scale(1.04)}
+.peca figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 16px;background:linear-gradient(transparent,#000d);font-family:Archivo;font-weight:800;font-style:italic;font-size:20px;text-transform:uppercase}
+.peca small{display:block;font-family:Inter;font-weight:400;font-style:normal;text-transform:none;font-size:14px;color:#ddd6c8;margin-top:2px}
+.p1{grid-column:1/8;aspect-ratio:4/5}.p2{grid-column:8/13;aspect-ratio:3/4.4;margin-top:70px}
+.p3{grid-column:1/6;aspect-ratio:3/4}.p4{grid-column:6/13;aspect-ratio:16/11;margin-top:-40px}
+.loja{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.loja>img{width:100%;border-radius:18px;aspect-ratio:4/5;object-fit:cover}
+.loja ul{list-style:none;padding:0;margin:22px 0 30px}
+.loja li{padding:14px 0;border-top:1px solid #ffffff22;font-size:16px}
+.loja li b{color:var(--dourado)}
+.final{text-align:center;padding:110px 20px 90px;position:relative;overflow:hidden}
+.final img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--dourado);margin-bottom:26px}
+.final h2{font-size:clamp(38px,8vw,76px);font-weight:900;font-style:italic;text-transform:uppercase;line-height:.95}
+.final p{color:var(--cinza);margin:18px auto 30px;max-width:46ch;line-height:1.6}
+footer{border-top:1px solid #ffffff1c;padding:26px 20px 110px;text-align:center;color:var(--cinza);font-size:14px;line-height:1.7}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;display:none}
+.fixo a{display:block;text-align:center;background:var(--vermelho);color:#fff;font-weight:600;font-size:17px;padding:17px;border-radius:999px;text-decoration:none;box-shadow:0 10px 30px #000a}
+.revela{opacity:0;transform:translateY(26px);transition:opacity .5s ease,transform .5s ease}
+.revela.visto{opacity:1;transform:none}
+@media(max-width:760px){
+ .topo nav{display:none}
+ .hero{padding-bottom:120px}
+ .hero-foto{right:-26%;height:72svh;opacity:.92}
+ .botao.claro{margin:10px 0 0}
+ .p1{grid-column:1/13}.p2{grid-column:1/10;margin-top:0}.p3{grid-column:4/13}.p4{grid-column:1/13;margin-top:0}
+ .loja{grid-template-columns:1fr}
+ .fixo{display:block}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.revela{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="topo">
+ <img src="assets/logo-bf.jpg" alt="Logo BF Modas">
+ <div class="nome"><b>BF</b> MODAS</div>
+ <nav><a href="#pecas">Peças</a><a href="#loja">A loja</a><a href="https://www.instagram.com/_bfmodas">Instagram</a></nav>
+</header>
+<section class="hero">
+ <div class="gigante" aria-hidden="true"><span>BF</span> MODAS</div>
+ <img class="hero-foto" src="assets/hero-oversize.webp" alt="Camiseta oversize branca da BF Modas vestida">
+ <div class="hero-texto">
+  <h1>Confiança, ousadia e <em>autenticidade</em></h1>
+  <p>Em cada peça. Moda masculina em Mogi Mirim, com envio para todo o Brasil.</p>
+  <a class="botao" href="https://linktr.ee/_bfmodas">Chamar no WhatsApp</a>
+  <a class="botao claro" href="#pecas">Ver as peças</a>
+ </div>
+</section>
+<div class="faixa" aria-hidden="true"><div>Camisetas oversize &nbsp;•&nbsp; Bermudas &nbsp;•&nbsp; Tênis &nbsp;•&nbsp; Do P ao G4 &nbsp;•&nbsp; Envio para todo o Brasil &nbsp;•&nbsp; Camisetas oversize &nbsp;•&nbsp; Bermudas &nbsp;•&nbsp; Tênis &nbsp;•&nbsp; Do P ao G4 &nbsp;•&nbsp; Envio para todo o Brasil &nbsp;•&nbsp;</div></div>
+<section class="secao" id="pecas">
+ <h2 class="revela">Direto da <em>arara</em></h2>
+ <p class="apoio revela">Foto real da loja, peça real no corpo. O que você vê aqui é o que tem na BF Modas.</p>
+ <div class="pecas">
+  <figure class="peca p1 revela"><img src="assets/colecao-vermelha.webp" alt="Coleção de camisetas vermelhas na loja BF Modas" loading="lazy"><figcaption>Camisetas<small>Básicas e com estampa nas costas, do P ao G4</small></figcaption></figure>
+  <figure class="peca p2 revela"><img src="assets/foto3.webp" alt="Tênis em destaque na BF Modas" loading="lazy"><figcaption>Tênis<small>Estilo e conforto para o dia a dia</small></figcaption></figure>
+  <figure class="peca p3 revela"><img src="assets/bermudas.webp" alt="Bermudas apresentadas na BF Modas" loading="lazy"><figcaption>Bermudas<small>Vários modelos e cores, todos os tamanhos</small></figcaption></figure>
+  <figure class="peca p4 revela"><img src="assets/foto2.webp" alt="Peça da BF Modas" loading="lazy"><figcaption>Novidades toda semana<small>Acompanha no Instagram @_bfmodas</small></figcaption></figure>
+ </div>
+</section>
+<section class="secao loja" id="loja">
+ <img class="revela" src="assets/loja-reel.webp" alt="Interior da loja BF Modas em Mogi Mirim" loading="lazy">
+ <div>
+  <h2 class="revela">A loja de porta fechada <em>mais famosa</em> de Mogi Mirim</h2>
+  <ul>
+   <li><b>Endereço</b> — Rua Sete de Setembro, 366, Aterrado, Mogi Mirim/SP</li>
+   <li><b>WhatsApp</b> — (19) 98451-0011</li>
+   <li><b>Envio</b> — para todo o Brasil</li>
+   <li><b>Instagram</b> — @_bfmodas, com as novidades da semana</li>
+  </ul>
+  <a class="botao" href="https://linktr.ee/_bfmodas">Pedir pelo WhatsApp</a>
+ </div>
+</section>
+<section class="final">
+ <img src="assets/logo-bf.jpg" alt="Logo BF Modas">
+ <h2>Vestiu BF,<br>vestiu atitude</h2>
+ <p>Chama no WhatsApp, escolhe a peça e a gente separa para você — na loja ou enviada para sua casa.</p>
+ <a class="botao" href="https://linktr.ee/_bfmodas">Chamar agora</a>
+ <a class="botao claro" href="https://www.instagram.com/_bfmodas">Ver o Instagram</a>
+</section>
+<footer>
+ BF Modas — Rua Sete de Setembro, 366, Aterrado, Mogi Mirim/SP<br>
+ Demonstração Jet Marketing — conceito não oficial
+</footer>
+<div class="fixo"><a href="https://linktr.ee/_bfmodas">Chamar no WhatsApp</a></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.revela').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
